@@ -1,5 +1,4 @@
 # Exp3-Sobel-edge-detection-filter-using-CUDA-to-enhance-the-performance-of-image-processing-tasks.
-<h3>AIM:</h3>
 <h3>NAME: HARI PRASATH P</h3>
 <h3>REGISTER NO:212224230084 </h3>
 <h3>EX. NO: 3</h3>
