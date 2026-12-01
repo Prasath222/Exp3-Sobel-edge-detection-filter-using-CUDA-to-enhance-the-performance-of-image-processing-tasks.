@@ -3,7 +3,7 @@
 <h3>NAME: HARI PRASATH P</h3>
 <h3>REGISTER NO:212224230084 </h3>
 <h3>EX. NO: 3</h3>
-<h3>DATE: 10-11-2007</h3>
+<h3>DATE: 30-12-2026</h3>
 <h1> <align=center> Sobel edge detection filter using CUDA </h3>
   Implement Sobel edge detection filtern using GPU.</h3>
 Experiment Details:
